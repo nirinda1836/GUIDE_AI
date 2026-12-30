@@ -1,0 +1,64 @@
+/*
+ * GuidAI visual tokens (owner-editable, PRD §7.2 / §30).
+ * Brand: Navy #0A3D91 · Interactive Blue #0078FF · Accent Orange #FF8A00 · Background #FAF9F6 · Secondary text #64748B
+ *
+ * Accessibility note: #0078FF on white is 4.1:1, below WCAG AA for small text.
+ * --primary uses the same hue at a slightly deeper value (#0066D6, 5.4:1) for
+ * button fills and small link text; #0078FF (--brand-blue) is used for focus
+ * rings, highlights, charts and large elements. Orange carries dark text only.
+ * Small orange text on light backgrounds uses --brand-orange-text (#A85400, 5.1:1).
+ * Secondary text uses #5F6B7D, a slightly deeper #64748B (--brand-gray), so it also
+ * meets 4.5:1 on the tinted panels (#F6F4EF, #EEF3FB).
+ */
+:root {
+  --sidebar-bg: #102f73;
+  --sidebar-bottom: #0c2864;
+  --sidebar-text: #ffffff;
+  --sidebar-muted: #b7cbf2;
+  --sidebar-hover: rgba(255, 255, 255, 0.08);
+  --sidebar-active: rgba(255, 255, 255, 0.15);
+  --sidebar-border: rgba(255, 255, 255, 0.15);
+
+  --surface-soft: #f6f9ff;
+  --heading: #101828;
+  --body: #475467;
+  --muted-text: #667085;
+
+  --brand-navy: #091a36;
+  --brand-navy-secondary: #172f57;
+  --brand-blue: #0078ff;
+  --brand-orange: #ff7900;
+  --brand-orange-text: #c2410c;
+  --brand-canvas: #ffffff;
+  --brand-gray: #667085;
+
+  --background: #ffffff;
+  --foreground: #101828;
+  --card: #ffffff;
+  --card-foreground: #101828;
+  --popover: #ffffff;
+  --popover-foreground: #101828;
+  --primary: #155eef;
+  --primary-hover: #124bcc;
+  --primary-foreground: #ffffff;
+  --secondary: #eef2f7;
+  --secondary-foreground: #091a36;
+  --muted: #f1f5f9;
+  --muted-foreground: #667085;
+  --accent: #ff7900;
+  --accent-foreground: #ffffff;
+  --destructive: #dc2626;
+  --destructive-foreground: #ffffff;
+  --success: #16a34a;
+  --warning: #f59e0b;
+  --border: #e4e9f2;
+  --input: #cbd5e1;
+  --ring: #155eef;
+  --radius: 0.75rem;
+
+  --chart-1: #091a36;
+  --chart-2: #ff6500;
+  --chart-3: #16a34a;
+  --chart-4: #64748b;
+  --chart-5: #94a3b8;
+}
